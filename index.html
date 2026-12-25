@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Airport Transfers in Dhaka, Fixed Fare — AeroRide Transfers</title><meta name="description" content="Fixed-fare airport transfers in Dhaka with flight tracking, meet and greet and 24/7 chauffeurs.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✈️</text></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="home">
+<div class="topbar"><div class="wrap"><span>✈️ Hazrat Shahjalal Intl Airport transfers · 24/7, every day of the year</span><span class="hide-s">Hotline <a href="tel:+8801700000000">+880 1700-000000</a> · <a href="mailto:hello@aeroride.com.bd">hello@aeroride.com.bd</a></span></div></div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="index.html"><span class="logo-mark">✈</span><span>AeroRide<small>TRANSFERS · DHAKA</small></span></a>
+<nav>
+<a href="index.html" data-nav="home">Home</a><a href="fleet.html" data-nav="fleet">Fleet</a><a href="routes.html" data-nav="routes">Routes &amp; fares</a><a href="booking.html" data-nav="booking">Book a ride</a><a href="about.html" data-nav="about">About</a><a href="faq.html" data-nav="faq">FAQ</a><a href="contact.html" data-nav="contact">Contact</a>
+</nav>
+<div class="nav-actions"><button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark or light theme">🌙</button><span id="authBox" style="display:flex;gap:10px"></span><button class="icon-btn burger" type="button" aria-label="Open menu">☰</button></div>
+</div></header>
+
+<div class="hero"><div class="hero-bg"><img src="images/hero.jpg" alt="Aircraft at the terminal at sunset"></div>
+<div class="wrap hero-inner"><div>
+<span class="eyebrow">★ 4.9 · 96,000+ airport rides</span>
+<h1>Land in Dhaka.<br>Your car is <span>already waiting.</span></h1>
+<p class="lead">Fixed-fare transfers between Hazrat Shahjalal International Airport and Gulshan, Banani, Uttara, Dhanmondi and beyond. We track your flight, meet you at arrivals, and the price you see is the price you pay.</p>
+<div class="hero-stats"><div><b>96,400+</b><span>completed rides</span></div><div><b>4.9 / 5</b><span>passenger rating</span></div><div><b>45 min</b><span>free waiting included</span></div><div><b>24/7</b><span>every day of the year</span></div></div>
+</div>
+<form class="book-card" id="heroBook"><h2>Get your fixed fare</h2><p class="sub">Instant quote — no account needed, free cancellation up to 6 hours before pickup.</p>
+<div class="field"><label for="bkFrom">Pickup point</label><select id="bkFrom"></select></div>
+<div class="swap-row"><button class="swap-btn" id="swapBtn" type="button" aria-label="Swap pickup and drop-off">⇅</button></div>
+<div class="field"><label for="bkTo">Drop-off point</label><select id="bkTo"></select></div>
+<div class="grid2"><div class="field"><label for="bkDate">Pickup date</label><input type="date" id="bkDate"></div>
+<div class="field"><label for="bkTime">Pickup time</label><input type="time" id="bkTime"></div></div>
+<div class="grid2"><div class="field"><label for="bkPax">Passengers</label><select id="bkPax"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>12</option><option>15</option><option>18</option></select></div>
+<div class="field"><label for="bkVehicle">Vehicle class</label><select id="bkVehicle"></select></div></div>
+<div class="estimate"><div><span>Your fixed fare</span><span id="estMeta"></span></div><b id="estPrice">৳0</b></div>
+<button class="btn" type="submit" style="width:100%">Book this ride →</button>
+<p id="estWarn" style="text-align:center;color:var(--muted);font-size:.85rem;margin-top:11px"></p>
+</form></div></div>
+
+<section><div class="wrap"><div class="sec-head center"><span class="eyebrow">How it works</span><h2>From touchdown to doorstep in four steps</h2><p>No taxi queues, no fare negotiations at midnight, no surprises.</p></div>
+<div class="steps">
+<div class="step"><div class="num">1</div><h3>Book in two minutes</h3><p>Pick your route, vehicle and pickup time. Pay by bKash, Nagad, card — or cash to the driver.</p></div>
+<div class="step"><div class="num">2</div><h3>We track your flight</h3><p>Add your flight number and your pickup moves with the real landing time, early or late.</p></div>
+<div class="step"><div class="num">3</div><h3>Meet at arrivals</h3><p>Your chauffeur waits with a name board, helps with every suitcase and walks you to the car.</p></div>
+<div class="step"><div class="num">4</div><h3>Ride at a fixed fare</h3><p>Tolls, parking and fuel are already included. Earn AeroPoints on every single trip.</p></div>
+</div></div></section>
+
+<section style="background:var(--surface)"><div class="wrap"><div class="split">
+<img class="rounded" src="images/plane.jpg" alt="Passenger aircraft at the gate during golden hour">
+<div><span class="eyebrow">Why AeroRide</span><h2 style="font-size:2.1rem;letter-spacing:-.02em;margin:14px 0 10px">The calm way through Dhaka traffic</h2>
+<p style="color:var(--muted)">Dhaka arrivals can be overwhelming — crowds, heat, and a dozen people offering you a ride. AeroRide removes all of it with one confirmed booking and one professional chauffeur who knows your name.</p>
+<ul class="check-list">
+<li><span class="tick">✓</span><span><b>Fixed fares, always.</b> The quote on this page is final — traffic jams never change your price.</span></li>
+<li><span class="tick">✓</span><span><b>Free waiting time.</b> 45 to 120 minutes depending on vehicle, covering immigration and baggage delays.</span></li>
+<li><span class="tick">✓</span><span><b>Verified chauffeurs.</b> Licensed, background-checked and rated after every trip.</span></li>
+<li><span class="tick">✓</span><span><b>Family ready.</b> Child seats, extra luggage help and microbuses for up to 18 passengers.</span></li>
+</ul><a class="btn sky" href="about.html">Meet the team</a></div></div></div></section>
+
+<section><div class="wrap"><div class="sec-head"><span class="eyebrow">Our fleet</span><h2>A car for every arrival</h2><p>From an eco electric city car to an 18-seat grand coach — every vehicle is air-conditioned, cleaned before your trip and driven by a rated chauffeur.</p></div>
+<div class="cards" id="homeFleet"></div>
+<div style="text-align:center;margin-top:34px"><a class="btn sky" href="fleet.html">See all 13 vehicles</a></div></div></section>
+
+<section style="background:var(--surface)"><div class="wrap"><div class="split">
+<div><span class="eyebrow">Popular routes</span><h2 style="font-size:2.1rem;letter-spacing:-.02em;margin:14px 0 10px">Fixed fares from the airport</h2>
+<p style="color:var(--muted);margin-bottom:22px">Sedan fares shown; larger vehicles scale fairly and are quoted instantly before you book. Tap the heart to save a route for one-tap rebooking.</p>
+<div id="homeRoutes"></div><a class="btn ghost" href="routes.html" style="margin-top:8px">All routes &amp; fares →</a></div>
+<img class="rounded" src="images/city.jpg" alt="City skyline at dusk seen from above">
+</div></div></section>
+
+<section><div class="wrap"><div class="sec-head center"><span class="eyebrow">Passenger stories</span><h2>Trusted at 2 a.m. and at rush hour</h2></div>
+<div class="cards" id="homeReviews"></div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="sec-head"><span class="eyebrow">Your chauffeurs</span><h2>Faces you will see at arrivals</h2></div>
+<div class="steps" id="homeDrivers"></div></div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="cta-band"><div><h2>Your flight lands soon?</h2><p>Book now with code <b>AEROWELCOME10</b> for 10% off your first AeroRide transfer.</p></div><a class="btn" href="booking.html">Book my transfer</a></div></div></section>
+
+<footer class="site"><div class="wrap"><div class="foot-grid">
+<div><a class="logo" href="index.html" style="color:#fff"><span class="logo-mark">✈</span><span>AeroRide<small>TRANSFERS · DHAKA</small></span></a>
+<p style="margin-top:16px;font-size:.93rem">Fixed-fare airport transfers between Hazrat Shahjalal International Airport and everywhere in Dhaka, Gazipur, Savar and Narayanganj. Flight tracked, driver waiting, price agreed before you ride.</p>
+<form class="news-row news-form"><input type="email" aria-label="Email for offers" autocomplete="email"><button class="btn small" type="submit">Get offers</button></form></div>
+<div><h4>Rides</h4><a href="booking.html">Book a transfer</a><a href="fleet.html">Our fleet</a><a href="routes.html">Routes &amp; fixed fares</a><a href="booking.html?from=hsia&to=gulshan">Airport → Gulshan</a><a href="booking.html?from=hsia&to=uttara">Airport → Uttara</a></div>
+<div><h4>Company</h4><a href="about.html">About AeroRide</a><a href="about.html#drivers">Our chauffeurs</a><a href="faq.html">Questions &amp; answers</a><a href="contact.html">Contact &amp; support</a><a href="dashboard.html">My bookings</a></div>
+<div><h4>Support</h4><a href="tel:+8801700000000">+880 1700-000000 (24/7)</a><a href="mailto:hello@aeroride.com.bd">hello@aeroride.com.bd</a><a href="contact.html">House 12, Road 5, Uttara Sector 11, Dhaka 1230</a><a href="faq.html">Cancellation policy</a><a href="login.html">Log in</a></div>
+</div><div class="foot-bottom"><span>© <span id="year">2026</span> AeroRide Transfers Ltd. All fares include tolls, parking and fuel.</span><span>Pay by bKash · Nagad · card · cash</span></div></div></footer>
+<script src="app.js"></script></body></html>
